@@ -88,6 +88,7 @@ services:
       context: ./backend
       dockerfile: Dockerfile
     volumes:
+      - ./backend:/app 
       - static_volume:/staticfiles:ro
       - media_volume:/app/media
       - ./backend/logs:/app/logs
